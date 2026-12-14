@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+ollama
+chromadb
+pymupdf
+python-docx
+openpyxl
+requests
+beautifulsoup4
+plotly
+sqlglot
