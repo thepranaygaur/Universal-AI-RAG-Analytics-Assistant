@@ -192,6 +192,44 @@ The design uses deterministic SQL for supported policy calculations rather than 
 
 This project demonstrates practical experience with RAG architecture, local LLM integration, semantic retrieval, schema-aware SQL generation, business KPI analysis, deterministic calculation design, human-in-the-loop AI, evaluation, caching and iterative reliability debugging.
 
+## Application Screenshots
+
+### 1. Knowledge Base
+![Knowledge Base](screenshots/01_knowledge_base.png)
+
+### 2. Semantic Search
+![Semantic Search](screenshots/02_semantic_search.png)
+
+### 3. RAG Question Answering
+![RAG Question Answering](screenshots/03_rag_question_answering.png)
+
+### 4. Conversational AI
+![Conversational AI](screenshots/04_conversational_ai.png)
+
+### 5. Structured Analytics
+![Structured Analytics](screenshots/05_structured_analytics.png)
+
+### 6. Automated Policy Mapping
+![Policy Mapping](screenshots/06_hybrid_policy_mapping.png)
+
+### 7. Hybrid Analytics Results
+![Hybrid Analytics](screenshots/07_hybrid_analytics_results.png)
+
+### 8. Evaluation and Security
+![Evaluation and Security](screenshots/08_evaluation_security.png)
+
+---
+
+## Testing Report
+
+Detailed documentation of functional testing, regression
+testing, reliability improvements, security controls,
+and known limitations.
+
+[View Complete Testing Report](docs/TESTING_REPORT.md)
+
+---
+
 ## Author
 
 **Pranay Gaur** — Data Analytics and Business Intelligence portfolio project.
