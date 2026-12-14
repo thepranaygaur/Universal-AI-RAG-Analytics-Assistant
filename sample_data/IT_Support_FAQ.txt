@@ -1,0 +1,8 @@
+Nova Analytics - IT Support FAQ
+Synthetic knowledge base
+
+Password reset links expire after 30 minutes.
+Critical incidents have a response target of 15 minutes.
+Standard support hours are Monday to Friday, 9 AM to 6 PM.
+Backups are retained for 30 days.
+Employees must enable multi-factor authentication.
